@@ -1,0 +1,6 @@
+# Brick Engine project: don't commit generated folders
+tmp/
+Log/
+Builds/
+# the key of encrypted game builds: keep it private (see the Build window)
+*.brickkey

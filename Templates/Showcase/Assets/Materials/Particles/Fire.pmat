@@ -1,0 +1,15 @@
+{
+  "format": "ParticleMaterial",
+  "Shader": "Shaders/Particles/Unlit.glsl",
+  "Blend Mode": 2,
+  "Transparency Layer": 0,
+  "Values": {
+    "u_Brightness": [
+      1.15,
+      0,
+      0,
+      0
+    ]
+  },
+  "Textures": {}
+}

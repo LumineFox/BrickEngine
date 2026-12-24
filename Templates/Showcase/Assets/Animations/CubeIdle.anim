@@ -1,0 +1,83 @@
+{
+ "format": "Animation",
+ "length": 2.0,
+ "frameRate": 30,
+ "loop": true,
+ "tracks": [
+  {
+   "path": "",
+   "property": "Transform/Position",
+   "components": 3,
+   "stepped": false,
+   "keys": [
+    [
+     0,
+     0.6,
+     0.5,
+     3.4
+    ],
+    [
+     1.0,
+     0.6,
+     0.75,
+     3.4
+    ],
+    [
+     2.0,
+     0.6,
+     0.5,
+     3.4
+    ]
+   ]
+  },
+  {
+   "path": "",
+   "property": "Transform/Rotation",
+   "components": 3,
+   "stepped": false,
+   "keys": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2.0,
+     0,
+     360,
+     0
+    ]
+   ]
+  },
+  {
+   "path": "",
+   "property": "Material/Values/u_Color",
+   "components": 4,
+   "stepped": false,
+   "keys": [
+    [
+     0,
+     1.0,
+     0.55,
+     0.2,
+     1
+    ],
+    [
+     1.0,
+     1.0,
+     0.8,
+     0.3,
+     1
+    ],
+    [
+     2.0,
+     1.0,
+     0.55,
+     0.2,
+     1
+    ]
+   ]
+  }
+ ]
+}

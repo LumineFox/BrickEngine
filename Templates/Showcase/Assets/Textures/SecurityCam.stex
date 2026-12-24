@@ -1,0 +1,8 @@
+{
+  "format": "StreamTexture",
+  "version": 1,
+  "width": 320,
+  "height": 180,
+  "frameRate": 12.0,
+  "notes": "Set a Camera's 'Stream To' to this file, then use it in any Material texture slot. frameRate = pictures per second a camera streams at (0 = every frame). A video or GIF playing into it always uses its own frame rate."
+}

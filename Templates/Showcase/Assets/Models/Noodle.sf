@@ -1,0 +1,8 @@
+{
+  "format": "SkinmeshFoundation",
+  "version": 1,
+  "model": "Assets/Models/Noodle.fbx",
+  "importScale": 1.0,
+  "maxWeightsPerVertex": 4,
+  "notes": "Targets a skinned .fbx. Put it in a Skinmesh component; the bones go to the Skin Skeleton."
+}

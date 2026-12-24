@@ -1,0 +1,7 @@
+{
+  "name": "Showcase",
+  "description": "One scene showing most of the engine: C++ and Lua scripts, lights and PBR, video, particles, animation and a popup window.",
+  "preview": "TemplatePreview.png",
+  "engine": "1.1.0",
+  "order": 3
+}

@@ -1,0 +1,5793 @@
+{
+  "format": "BrickScene",
+  "version": 1,
+  "name": "Main",
+  "bricks": [
+    {
+      "id": 1000,
+      "name": "Scene Settings",
+      "active": true,
+      "hidden": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "SceneSettings",
+          "enabled": true,
+          "data": {
+            "Sky": 0,
+            "Sky Shader": "Shaders/Skybox.glsl",
+            "Sky Values": {},
+            "Sky Textures": {},
+            "Background": [
+              0.19,
+              0.3,
+              0.47,
+              1.0
+            ],
+            "Source": 2,
+            "Intensity": 1.0,
+            "Fog": 0,
+            "Match Horizon": true,
+            "Fog Color": [
+              0.62,
+              0.68,
+              0.76
+            ],
+            "Start": 15.0,
+            "End": 90.0,
+            "Density": 0.015,
+            "Auto Bake": true,
+            "Shadow Resolution": 1,
+            "Ambient Color": [
+              0.22,
+              0.24,
+              0.28
+            ],
+            "Sky Light": [
+              0.3,
+              0.38,
+              0.5
+            ],
+            "Ground Light": [
+              0.16,
+              0.15,
+              0.14
+            ],
+            "Use Post Processing": true,
+            "Anti-aliasing (FXAA)": true,
+            "Ambient Occlusion": true,
+            "AO Intensity": 1.2,
+            "AO Radius": 0.6,
+            "Bloom": true,
+            "Bloom Threshold": 1.0,
+            "Bloom Intensity": 0.5,
+            "Bloom Radius": 5,
+            "Bloom Tint": [
+              1,
+              1,
+              1
+            ],
+            "Color Grading": true,
+            "Exposure": -0.25,
+            "Contrast": 0.1,
+            "Saturation": 0.15,
+            "Brightness": 0.0,
+            "Hue Shift": 0.0,
+            "Temperature": 0.05,
+            "Tint": 0.0,
+            "Color Filter": [
+              1,
+              1,
+              1
+            ],
+            "Look": 0,
+            "Vignette": true,
+            "Vignette Intensity": 0.3,
+            "Vignette Smoothness": 0.5,
+            "Vignette Roundness": 1.0,
+            "Vignette Color": [
+              0,
+              0,
+              0
+            ],
+            "Motion Blur": false,
+            "Depth Of Field": false
+          }
+        }
+      ]
+    },
+    {
+      "id": 1001,
+      "name": "Sun",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          8,
+          0
+        ],
+        "rotation": [
+          -55,
+          -35,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "enabled": true,
+          "data": {
+            "Type": 0,
+            "Color": [
+              1.0,
+              0.96,
+              0.9
+            ],
+            "Intensity": 0.8,
+            "Range": 10,
+            "Cast Shadows": true,
+            "Shadow Strength": 0.7,
+            "Shadow Distance": 15.0,
+            "Shadow Softness": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "name": "Ceiling Light",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          2.8,
+          0.2
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "enabled": true,
+          "data": {
+            "Type": 1,
+            "Color": [
+              1.0,
+              0.95,
+              0.85
+            ],
+            "Intensity": 1.0,
+            "Range": 8.0,
+            "Cast Shadows": false,
+            "Shadow Strength": 0.7,
+            "Shadow Distance": 15.0,
+            "Shadow Softness": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "name": "Floor",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          0,
+          0.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1,
+          0.65
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 2,
+            "Cast Shadows": false
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                1,
+                1,
+                1,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.2,
+                0,
+                0,
+                0
+              ],
+              "u_Tiling": [
+                5.0,
+                5.0,
+                0,
+                0
+              ]
+            },
+            "Textures": {
+              "u_AlbedoMap": "Assets/Textures/Grid.png"
+            }
+          }
+        },
+        {
+          "type": "MeshCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "name": "Back Wall",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          1.5,
+          -2.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          10,
+          3,
+          0.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.55,
+                0.58,
+                0.63,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.1,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "name": "Left Wall",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -5,
+          1.5,
+          0.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.2,
+          3,
+          6.4
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.55,
+                0.58,
+                0.63,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.1,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "name": "Right Wall",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          5,
+          1.5,
+          0.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.2,
+          3,
+          6.4
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.55,
+                0.58,
+                0.63,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.1,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1007,
+      "name": "Front Wall",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          1.5,
+          3.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          10,
+          3,
+          0.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.55,
+                0.58,
+                0.63,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.1,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1008,
+      "name": "VR Rig",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          0,
+          2.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "VRRig",
+          "enabled": true,
+          "data": {
+            "Move Speed": 2.0,
+            "Turning": 0,
+            "Snap Angle": 30.0,
+            "Turn Speed": 90.0,
+            "Teleport": true,
+            "Teleport Range": 15.0,
+            "Eye Height": 1.6,
+            "Mouse Look": 0.15,
+            "Reach": 6.0,
+            "Render Scale": 1.0
+          }
+        },
+        {
+          "type": "CharacterController",
+          "enabled": true,
+          "data": {
+            "Center": [
+              0,
+              0.9,
+              0
+            ],
+            "Radius": 0.25,
+            "Height": 1.8,
+            "Step Height": 0.35,
+            "Slope Limit": 50.0,
+            "Use Gravity": true,
+            "Gravity Scale": 1.0,
+            "Push Power": 1.0,
+            "Layer": 1,
+            "Velocity": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 1009,
+      "name": "Head",
+      "active": true,
+      "parent": 1008,
+      "transform": {
+        "position": [
+          0,
+          1.6,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Camera",
+          "enabled": true,
+          "data": {
+            "Orthographic": false,
+            "Field Of View": 70.0,
+            "Near": 0.05,
+            "Far": 200.0,
+            "Background": [
+              0.19,
+              0.3,
+              0.47,
+              1.0
+            ],
+            "Depth": 0,
+            "Stream To": "",
+            "Resolution Width": 0,
+            "Resolution Height": 0,
+            "Frame Rate": 0.0,
+            "Clear With": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 1010,
+      "name": "Left Hand",
+      "active": true,
+      "parent": 1008,
+      "transform": {
+        "position": [
+          -0.2,
+          1.1,
+          -0.3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "VRHand",
+          "enabled": true,
+          "data": {
+            "Side": 0,
+            "Color": [
+              0.25,
+              0.55,
+              1.0,
+              1.0
+            ],
+            "Show Controller": true
+          }
+        }
+      ]
+    },
+    {
+      "id": 1011,
+      "name": "Right Hand",
+      "active": true,
+      "parent": 1008,
+      "transform": {
+        "position": [
+          0.2,
+          1.1,
+          -0.3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "VRHand",
+          "enabled": true,
+          "data": {
+            "Side": 1,
+            "Color": [
+              0.25,
+              0.55,
+              1.0,
+              1.0
+            ],
+            "Show Controller": true
+          }
+        }
+      ]
+    },
+    {
+      "id": 1012,
+      "name": "Body",
+      "active": true,
+      "parent": 1008,
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "VRBody",
+          "enabled": true,
+          "data": {
+            "Hide Head": true,
+            "Hide Hands": true,
+            "Step Distance": 0.3,
+            "Step Time": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1013,
+      "name": "Hips",
+      "active": true,
+      "parent": 1012,
+      "transform": {
+        "position": [
+          0,
+          0.95,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1014,
+      "name": "Pelvis",
+      "active": true,
+      "parent": 1013,
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.32,
+          0.16,
+          0.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.28,
+                0.38,
+                0.66,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5,
+            "Layer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1015,
+      "name": "Spine",
+      "active": true,
+      "parent": 1013,
+      "transform": {
+        "position": [
+          0,
+          0.1,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1016,
+      "name": "Torso",
+      "active": true,
+      "parent": 1015,
+      "transform": {
+        "position": [
+          0,
+          0.22,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.38,
+          0.44,
+          0.22
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.33,
+                0.45,
+                0.78,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5,
+            "Layer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1017,
+      "name": "Neck",
+      "active": true,
+      "parent": 1015,
+      "transform": {
+        "position": [
+          0,
+          0.48,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1018,
+      "name": "Head",
+      "active": true,
+      "parent": 1017,
+      "transform": {
+        "position": [
+          0,
+          0.06,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1019,
+      "name": "Head Box",
+      "active": true,
+      "parent": 1018,
+      "transform": {
+        "position": [
+          0,
+          0.11,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.22,
+          0.24,
+          0.24
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.93,
+                0.78,
+                0.62,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5,
+            "Layer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1020,
+      "name": "Left Shoulder",
+      "active": true,
+      "parent": 1015,
+      "transform": {
+        "position": [
+          -0.25,
+          0.42,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1021,
+      "name": "Left Upper Arm",
+      "active": true,
+      "parent": 1020,
+      "transform": {
+        "position": [
+          0,
+          -0.14,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.1,
+          0.28,
+          0.1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.28,
+                0.38,
+                0.66,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5,
+            "Layer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1022,
+      "name": "Left Elbow",
+      "active": true,
+      "parent": 1020,
+      "transform": {
+        "position": [
+          0,
+          -0.28,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1023,
+      "name": "Left Forearm",
+      "active": true,
+      "parent": 1022,
+      "transform": {
+        "position": [
+          0,
+          -0.13,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.09,
+          0.26,
+          0.09
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.28,
+                0.38,
+                0.66,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5,
+            "Layer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1024,
+      "name": "Left Hand",
+      "active": true,
+      "parent": 1022,
+      "transform": {
+        "position": [
+          0,
+          -0.27,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1025,
+      "name": "Left Hand Box",
+      "active": true,
+      "parent": 1024,
+      "transform": {
+        "position": [
+          0,
+          -0.06,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.08,
+          0.12,
+          0.04
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.93,
+                0.78,
+                0.62,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5,
+            "Layer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1026,
+      "name": "Right Shoulder",
+      "active": true,
+      "parent": 1015,
+      "transform": {
+        "position": [
+          0.25,
+          0.42,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1027,
+      "name": "Right Upper Arm",
+      "active": true,
+      "parent": 1026,
+      "transform": {
+        "position": [
+          0,
+          -0.14,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.1,
+          0.28,
+          0.1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.28,
+                0.38,
+                0.66,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5,
+            "Layer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1028,
+      "name": "Right Elbow",
+      "active": true,
+      "parent": 1026,
+      "transform": {
+        "position": [
+          0,
+          -0.28,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1029,
+      "name": "Right Forearm",
+      "active": true,
+      "parent": 1028,
+      "transform": {
+        "position": [
+          0,
+          -0.13,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.09,
+          0.26,
+          0.09
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.28,
+                0.38,
+                0.66,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5,
+            "Layer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1030,
+      "name": "Right Hand",
+      "active": true,
+      "parent": 1028,
+      "transform": {
+        "position": [
+          0,
+          -0.27,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1031,
+      "name": "Right Hand Box",
+      "active": true,
+      "parent": 1030,
+      "transform": {
+        "position": [
+          0,
+          -0.06,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.08,
+          0.12,
+          0.04
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.93,
+                0.78,
+                0.62,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5,
+            "Layer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1032,
+      "name": "Left Hip",
+      "active": true,
+      "parent": 1013,
+      "transform": {
+        "position": [
+          -0.1,
+          -0.05,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1033,
+      "name": "Left Thigh",
+      "active": true,
+      "parent": 1032,
+      "transform": {
+        "position": [
+          0,
+          -0.21,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.14,
+          0.42,
+          0.14
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.22,
+                0.24,
+                0.3,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5,
+            "Layer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1034,
+      "name": "Left Knee",
+      "active": true,
+      "parent": 1032,
+      "transform": {
+        "position": [
+          0,
+          -0.42,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1035,
+      "name": "Left Shin",
+      "active": true,
+      "parent": 1034,
+      "transform": {
+        "position": [
+          0,
+          -0.2,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.12,
+          0.4,
+          0.12
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.22,
+                0.24,
+                0.3,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5,
+            "Layer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1036,
+      "name": "Left Foot",
+      "active": true,
+      "parent": 1034,
+      "transform": {
+        "position": [
+          0,
+          -0.43,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1037,
+      "name": "Left Foot Box",
+      "active": true,
+      "parent": 1036,
+      "transform": {
+        "position": [
+          0,
+          -0.02,
+          -0.05
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.11,
+          0.06,
+          0.24
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.12,
+                0.12,
+                0.13,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5,
+            "Layer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1038,
+      "name": "Right Hip",
+      "active": true,
+      "parent": 1013,
+      "transform": {
+        "position": [
+          0.1,
+          -0.05,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1039,
+      "name": "Right Thigh",
+      "active": true,
+      "parent": 1038,
+      "transform": {
+        "position": [
+          0,
+          -0.21,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.14,
+          0.42,
+          0.14
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.22,
+                0.24,
+                0.3,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5,
+            "Layer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1040,
+      "name": "Right Knee",
+      "active": true,
+      "parent": 1038,
+      "transform": {
+        "position": [
+          0,
+          -0.42,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1041,
+      "name": "Right Shin",
+      "active": true,
+      "parent": 1040,
+      "transform": {
+        "position": [
+          0,
+          -0.2,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.12,
+          0.4,
+          0.12
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.22,
+                0.24,
+                0.3,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5,
+            "Layer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1042,
+      "name": "Right Foot",
+      "active": true,
+      "parent": 1040,
+      "transform": {
+        "position": [
+          0,
+          -0.43,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1043,
+      "name": "Right Foot Box",
+      "active": true,
+      "parent": 1042,
+      "transform": {
+        "position": [
+          0,
+          -0.02,
+          -0.05
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.11,
+          0.06,
+          0.24
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.12,
+                0.12,
+                0.13,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5,
+            "Layer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 1044,
+      "name": "Step 1",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -3.6,
+          0.075,
+          2.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.2,
+          0.15,
+          0.35
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.5,
+                0.5,
+                0.55,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.2,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1045,
+      "name": "Step 2",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -3.6,
+          0.15,
+          2.25
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.2,
+          0.3,
+          0.35
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.5,
+                0.5,
+                0.55,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.2,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1046,
+      "name": "Step 3",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -3.6,
+          0.22499999999999998,
+          1.9000000000000001
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.2,
+          0.44999999999999996,
+          0.35
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.5,
+                0.5,
+                0.55,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.2,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1047,
+      "name": "Platform",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -3.6,
+          0.225,
+          1.2
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.2,
+          0.45,
+          1.4
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.45,
+                0.47,
+                0.52,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.2,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1048,
+      "name": "Button Table",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -3.0,
+          0.45,
+          -1.2
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.2,
+          0.9,
+          0.75
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.42,
+                0.3,
+                0.22,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.35,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1049,
+      "name": "Red Lamp",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -3.25,
+          1.2,
+          -1.45
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.14,
+          0.14,
+          0.14
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 1,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.9,
+                0.9,
+                0.9,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.8,
+                0,
+                0,
+                0
+              ],
+              "u_EmissionColor": [
+                0.05,
+                0.05,
+                0.05,
+                1.0
+              ]
+            },
+            "Textures": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": 1050,
+      "name": "Red Lamp Light",
+      "active": true,
+      "parent": 1049,
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "enabled": true,
+          "data": {
+            "Type": 1,
+            "Color": [
+              1.0,
+              0.3,
+              0.2
+            ],
+            "Intensity": 0.0,
+            "Range": 3.0,
+            "Cast Shadows": false,
+            "Shadow Strength": 0.7,
+            "Shadow Distance": 15.0,
+            "Shadow Softness": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1051,
+      "name": "Green Lamp",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -2.75,
+          1.2,
+          -1.45
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.14,
+          0.14,
+          0.14
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 1,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.9,
+                0.9,
+                0.9,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.8,
+                0,
+                0,
+                0
+              ],
+              "u_EmissionColor": [
+                0.05,
+                0.05,
+                0.05,
+                1.0
+              ]
+            },
+            "Textures": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": 1052,
+      "name": "Green Lamp Light",
+      "active": true,
+      "parent": 1051,
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "enabled": true,
+          "data": {
+            "Type": 1,
+            "Color": [
+              0.3,
+              1.0,
+              0.35
+            ],
+            "Intensity": 0.0,
+            "Range": 3.0,
+            "Cast Shadows": false,
+            "Shadow Strength": 0.7,
+            "Shadow Distance": 15.0,
+            "Shadow Softness": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1053,
+      "name": "Momentary Button Base",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -3.25,
+          0.91,
+          -1.1
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.15,
+          0.02,
+          0.15
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.12,
+                0.12,
+                0.14,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.4,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1054,
+      "name": "Momentary Button",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -3.25,
+          0.935,
+          -1.1
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.1,
+          0.03,
+          0.1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 3,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.9,
+                0.15,
+                0.1,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.5,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        },
+        {
+          "type": "InteractiveButton",
+          "enabled": true,
+          "data": {
+            "Mode": 0,
+            "Press Depth": 0.012,
+            "Buzz": 0.5,
+            "On": false
+          }
+        },
+        {
+          "type": "Sound",
+          "enabled": true,
+          "data": {
+            "Sound Type": 1,
+            "Clip": "Assets/Media/Click.wav",
+            "Stream Source": 0,
+            "Volume": 0.6,
+            "Loop": false,
+            "Play On Start": false,
+            "Spatial (3D)": true,
+            "Range": 15.0
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/ButtonLamp.lua",
+            "Props": [
+              {
+                "Name": "lamp",
+                "Type": 6,
+                "Value": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "Text": "",
+                "Brick": 1049,
+                "Whole Number": false
+              },
+              {
+                "Name": "color",
+                "Type": 5,
+                "Value": [
+                  0.9,
+                  0.15,
+                  0.1,
+                  1.0
+                ],
+                "Text": "",
+                "Brick": 0,
+                "Whole Number": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 1055,
+      "name": "Toggle Button Base",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -2.75,
+          0.91,
+          -1.1
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.15,
+          0.02,
+          0.15
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.12,
+                0.12,
+                0.14,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.4,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1056,
+      "name": "Toggle Button",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -2.75,
+          0.935,
+          -1.1
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.1,
+          0.03,
+          0.1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 3,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.15,
+                0.75,
+                0.2,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.5,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        },
+        {
+          "type": "InteractiveButton",
+          "enabled": true,
+          "data": {
+            "Mode": 1,
+            "Press Depth": 0.012,
+            "Buzz": 0.5,
+            "On": false
+          }
+        },
+        {
+          "type": "Sound",
+          "enabled": true,
+          "data": {
+            "Sound Type": 1,
+            "Clip": "Assets/Media/Click.wav",
+            "Stream Source": 0,
+            "Volume": 0.6,
+            "Loop": false,
+            "Play On Start": false,
+            "Spatial (3D)": true,
+            "Range": 15.0
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/ButtonLamp.lua",
+            "Props": [
+              {
+                "Name": "lamp",
+                "Type": 6,
+                "Value": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "Text": "",
+                "Brick": 1051,
+                "Whole Number": false
+              },
+              {
+                "Name": "color",
+                "Type": 5,
+                "Value": [
+                  0.15,
+                  0.75,
+                  0.2,
+                  1.0
+                ],
+                "Text": "",
+                "Brick": 0,
+                "Whole Number": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 1057,
+      "name": "Slider Table",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -1.0,
+          0.45,
+          -1.2
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.2,
+          0.9,
+          0.75
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.42,
+                0.3,
+                0.22,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.35,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1058,
+      "name": "Slider Lamp",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -1.0,
+          1.25,
+          -1.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.14,
+          0.14,
+          0.14
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 1,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.9,
+                0.9,
+                0.9,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.8,
+                0,
+                0,
+                0
+              ],
+              "u_EmissionColor": [
+                0.05,
+                0.05,
+                0.05,
+                1.0
+              ]
+            },
+            "Textures": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": 1059,
+      "name": "Slider Lamp Light",
+      "active": true,
+      "parent": 1058,
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "enabled": true,
+          "data": {
+            "Type": 1,
+            "Color": [
+              1.0,
+              0.85,
+              0.6
+            ],
+            "Intensity": 0.0,
+            "Range": 3.0,
+            "Cast Shadows": false,
+            "Shadow Strength": 0.7,
+            "Shadow Distance": 15.0,
+            "Shadow Softness": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1060,
+      "name": "Brightness Slider Track",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -1.0,
+          0.905,
+          -1.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.34,
+          0.01,
+          0.025
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.12,
+                0.12,
+                0.14,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.2,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": 1061,
+      "name": "Brightness Slider",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -0.97,
+          0.93,
+          -1.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.04,
+          0.04,
+          0.06
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.95,
+                0.95,
+                0.95,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.6,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        },
+        {
+          "type": "Slider",
+          "enabled": true,
+          "data": {
+            "Length": 0.3,
+            "Min Value": 0.0,
+            "Max Value": 1.0,
+            "Value": 0.6,
+            "Notches": 0,
+            "Grab Radius": 0.06
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/SliderLamp.lua",
+            "Props": [
+              {
+                "Name": "lamp",
+                "Type": 6,
+                "Value": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "Text": "",
+                "Brick": 1058,
+                "Whole Number": false
+              },
+              {
+                "Name": "what",
+                "Type": 2,
+                "Value": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "Text": "brightness",
+                "Brick": 0,
+                "Whole Number": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 1062,
+      "name": "Colour Slider Track",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -1.0,
+          0.905,
+          -1.3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.34,
+          0.01,
+          0.025
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.12,
+                0.12,
+                0.14,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.2,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": 1063,
+      "name": "Colour Slider",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -1.15,
+          0.93,
+          -1.3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.04,
+          0.04,
+          0.06
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.95,
+                0.95,
+                0.95,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.6,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        },
+        {
+          "type": "Slider",
+          "enabled": true,
+          "data": {
+            "Length": 0.3,
+            "Min Value": 0.0,
+            "Max Value": 1.0,
+            "Value": 0.0,
+            "Notches": 6,
+            "Grab Radius": 0.06
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/SliderLamp.lua",
+            "Props": [
+              {
+                "Name": "lamp",
+                "Type": 6,
+                "Value": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "Text": "",
+                "Brick": 1058,
+                "Whole Number": false
+              },
+              {
+                "Name": "what",
+                "Type": 2,
+                "Value": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "Text": "color",
+                "Brick": 0,
+                "Whole Number": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 1064,
+      "name": "Machine Table",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          1.0,
+          0.45,
+          -1.2
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.2,
+          0.9,
+          0.75
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.42,
+                0.3,
+                0.22,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.35,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1065,
+      "name": "Machine",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          1.15,
+          1.05,
+          -1.4
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.45,
+          0.3,
+          0.32
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.55,
+                0.58,
+                0.62,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.5,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1066,
+      "name": "Fan",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          1.05,
+          1.05,
+          -1.235
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.2,
+          0.01,
+          0.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 3,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.12,
+                0.12,
+                0.14,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": 1067,
+      "name": "Fan Blade",
+      "active": true,
+      "parent": 1066,
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.9,
+          1.5,
+          0.15
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.8,
+                0.8,
+                0.85,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.5,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": 1068,
+      "name": "Status Light",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          1.3,
+          1.12,
+          -1.235
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.05,
+          0.05,
+          0.05
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 1,
+            "Cast Shadows": false
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.3,
+                0.3,
+                0.3,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.9,
+                0,
+                0,
+                0
+              ],
+              "u_EmissionColor": [
+                1.0,
+                0.15,
+                0.1,
+                1.0
+              ]
+            },
+            "Textures": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": 1069,
+      "name": "Battery Slot",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          1.15,
+          1.27,
+          -1.4
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "SnapReceiver",
+          "enabled": true,
+          "data": {
+            "Tag": "Battery",
+            "Snap Radius": 0.15,
+            "Show Preview": true,
+            "Occupied": false
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/BatteryMachine.lua",
+            "Props": [
+              {
+                "Name": "fan",
+                "Type": 6,
+                "Value": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "Text": "",
+                "Brick": 1066,
+                "Whole Number": false
+              },
+              {
+                "Name": "status",
+                "Type": 6,
+                "Value": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "Text": "",
+                "Brick": 1068,
+                "Whole Number": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 1070,
+      "name": "Socket",
+      "active": true,
+      "parent": 1069,
+      "transform": {
+        "position": [
+          0,
+          -0.065,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.09,
+          0.012,
+          0.09
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 3,
+            "Cast Shadows": false
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.12,
+                0.12,
+                0.14,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.2,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": 1071,
+      "name": "Battery",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0.75,
+          1.0,
+          -1.05
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.06,
+          0.12,
+          0.06
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 3,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                1.0,
+                0.8,
+                0.1,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.6,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        },
+        {
+          "type": "DynamicBone",
+          "enabled": true,
+          "data": {
+            "Mass": 0.4,
+            "Drag": 0.05,
+            "Use Gravity": true,
+            "Is Kinematic": false,
+            "Velocity": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "type": "Grabbable",
+          "enabled": true,
+          "data": {
+            "Grab Radius": 0.05,
+            "Throw Strength": 1.0
+          }
+        },
+        {
+          "type": "Snapper",
+          "enabled": true,
+          "data": {
+            "Tag": "Battery"
+          }
+        },
+        {
+          "type": "Sound",
+          "enabled": true,
+          "data": {
+            "Sound Type": 1,
+            "Clip": "Assets/Media/Click.wav",
+            "Stream Source": 0,
+            "Volume": 0.6,
+            "Loop": false,
+            "Play On Start": false,
+            "Spatial (3D)": true,
+            "Range": 15.0
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/GrabToy.lua",
+            "Props": []
+          }
+        }
+      ]
+    },
+    {
+      "id": 1072,
+      "name": "Grab Table",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          3.0,
+          0.45,
+          -1.2
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.2,
+          0.9,
+          0.75
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.42,
+                0.3,
+                0.22,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.35,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1073,
+      "name": "Cube 1",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          2.75,
+          0.96,
+          -1.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.1,
+          0.1,
+          0.1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.9,
+                0.3,
+                0.3,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.4,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        },
+        {
+          "type": "DynamicBone",
+          "enabled": true,
+          "data": {
+            "Mass": 0.3,
+            "Drag": 0.05,
+            "Use Gravity": true,
+            "Is Kinematic": false,
+            "Velocity": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "type": "Grabbable",
+          "enabled": true,
+          "data": {
+            "Grab Radius": 0.05,
+            "Throw Strength": 1.0
+          }
+        },
+        {
+          "type": "Sound",
+          "enabled": true,
+          "data": {
+            "Sound Type": 1,
+            "Clip": "Assets/Media/Click.wav",
+            "Stream Source": 0,
+            "Volume": 0.6,
+            "Loop": false,
+            "Play On Start": false,
+            "Spatial (3D)": true,
+            "Range": 15.0
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/GrabToy.lua",
+            "Props": []
+          }
+        }
+      ]
+    },
+    {
+      "id": 1074,
+      "name": "Cube 2",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          3.0,
+          0.96,
+          -1.05
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.1,
+          0.1,
+          0.1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.3,
+                0.6,
+                0.95,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.4,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        },
+        {
+          "type": "DynamicBone",
+          "enabled": true,
+          "data": {
+            "Mass": 0.3,
+            "Drag": 0.05,
+            "Use Gravity": true,
+            "Is Kinematic": false,
+            "Velocity": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "type": "Grabbable",
+          "enabled": true,
+          "data": {
+            "Grab Radius": 0.05,
+            "Throw Strength": 1.0
+          }
+        },
+        {
+          "type": "Sound",
+          "enabled": true,
+          "data": {
+            "Sound Type": 1,
+            "Clip": "Assets/Media/Click.wav",
+            "Stream Source": 0,
+            "Volume": 0.6,
+            "Loop": false,
+            "Play On Start": false,
+            "Spatial (3D)": true,
+            "Range": 15.0
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/GrabToy.lua",
+            "Props": []
+          }
+        }
+      ]
+    },
+    {
+      "id": 1075,
+      "name": "Cube 3",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          3.25,
+          0.96,
+          -1.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.1,
+          0.1,
+          0.1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.95,
+                0.85,
+                0.3,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.4,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        },
+        {
+          "type": "DynamicBone",
+          "enabled": true,
+          "data": {
+            "Mass": 0.3,
+            "Drag": 0.05,
+            "Use Gravity": true,
+            "Is Kinematic": false,
+            "Velocity": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "type": "Grabbable",
+          "enabled": true,
+          "data": {
+            "Grab Radius": 0.05,
+            "Throw Strength": 1.0
+          }
+        },
+        {
+          "type": "Sound",
+          "enabled": true,
+          "data": {
+            "Sound Type": 1,
+            "Clip": "Assets/Media/Click.wav",
+            "Stream Source": 0,
+            "Volume": 0.6,
+            "Loop": false,
+            "Play On Start": false,
+            "Spatial (3D)": true,
+            "Range": 15.0
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/GrabToy.lua",
+            "Props": []
+          }
+        }
+      ]
+    },
+    {
+      "id": 1076,
+      "name": "Ball",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          3.0,
+          0.97,
+          -1.35
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.12,
+          0.12,
+          0.12
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 1,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.95,
+                0.45,
+                0.85,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.6,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "SphereCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Radius": 0.5,
+            "Bounciness": 0.4,
+            "Friction": 0.4
+          }
+        },
+        {
+          "type": "DynamicBone",
+          "enabled": true,
+          "data": {
+            "Mass": 0.25,
+            "Drag": 0.05,
+            "Use Gravity": true,
+            "Is Kinematic": false,
+            "Velocity": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "type": "Grabbable",
+          "enabled": true,
+          "data": {
+            "Grab Radius": 0.05,
+            "Throw Strength": 1.2
+          }
+        },
+        {
+          "type": "Sound",
+          "enabled": true,
+          "data": {
+            "Sound Type": 1,
+            "Clip": "Assets/Media/Click.wav",
+            "Stream Source": 0,
+            "Volume": 0.6,
+            "Loop": false,
+            "Play On Start": false,
+            "Spatial (3D)": true,
+            "Range": 15.0
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/GrabToy.lua",
+            "Props": []
+          }
+        }
+      ]
+    },
+    {
+      "id": 1077,
+      "name": "Poke Panel",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          1.45,
+          -2.48
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.3,
+          0.5,
+          0.04
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.12,
+                0.12,
+                0.14,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.3,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1078,
+      "name": "Warm Wall Button",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -0.45,
+          1.45,
+          -2.445
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.03,
+          0.16
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                1.0,
+                0.85,
+                0.6,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.5,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        },
+        {
+          "type": "InteractiveButton",
+          "enabled": true,
+          "data": {
+            "Mode": 0,
+            "Press Depth": 0.012,
+            "Buzz": 0.5,
+            "On": false
+          }
+        },
+        {
+          "type": "Sound",
+          "enabled": true,
+          "data": {
+            "Sound Type": 1,
+            "Clip": "Assets/Media/Click.wav",
+            "Stream Source": 0,
+            "Volume": 0.6,
+            "Loop": false,
+            "Play On Start": false,
+            "Spatial (3D)": true,
+            "Range": 15.0
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/PokeWall.lua",
+            "Props": [
+              {
+                "Name": "light",
+                "Type": 6,
+                "Value": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "Text": "",
+                "Brick": 1002,
+                "Whole Number": false
+              },
+              {
+                "Name": "color",
+                "Type": 5,
+                "Value": [
+                  1.0,
+                  0.85,
+                  0.6,
+                  1.0
+                ],
+                "Text": "",
+                "Brick": 0,
+                "Whole Number": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 1079,
+      "name": "Red Wall Button",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -0.15000000000000002,
+          1.45,
+          -2.445
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.03,
+          0.16
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                1.0,
+                0.3,
+                0.25,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.5,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        },
+        {
+          "type": "InteractiveButton",
+          "enabled": true,
+          "data": {
+            "Mode": 0,
+            "Press Depth": 0.012,
+            "Buzz": 0.5,
+            "On": false
+          }
+        },
+        {
+          "type": "Sound",
+          "enabled": true,
+          "data": {
+            "Sound Type": 1,
+            "Clip": "Assets/Media/Click.wav",
+            "Stream Source": 0,
+            "Volume": 0.6,
+            "Loop": false,
+            "Play On Start": false,
+            "Spatial (3D)": true,
+            "Range": 15.0
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/PokeWall.lua",
+            "Props": [
+              {
+                "Name": "light",
+                "Type": 6,
+                "Value": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "Text": "",
+                "Brick": 1002,
+                "Whole Number": false
+              },
+              {
+                "Name": "color",
+                "Type": 5,
+                "Value": [
+                  1.0,
+                  0.3,
+                  0.25,
+                  1.0
+                ],
+                "Text": "",
+                "Brick": 0,
+                "Whole Number": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 1080,
+      "name": "Green Wall Button",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0.14999999999999997,
+          1.45,
+          -2.445
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.03,
+          0.16
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.35,
+                1.0,
+                0.4,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.5,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        },
+        {
+          "type": "InteractiveButton",
+          "enabled": true,
+          "data": {
+            "Mode": 0,
+            "Press Depth": 0.012,
+            "Buzz": 0.5,
+            "On": false
+          }
+        },
+        {
+          "type": "Sound",
+          "enabled": true,
+          "data": {
+            "Sound Type": 1,
+            "Clip": "Assets/Media/Click.wav",
+            "Stream Source": 0,
+            "Volume": 0.6,
+            "Loop": false,
+            "Play On Start": false,
+            "Spatial (3D)": true,
+            "Range": 15.0
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/PokeWall.lua",
+            "Props": [
+              {
+                "Name": "light",
+                "Type": 6,
+                "Value": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "Text": "",
+                "Brick": 1002,
+                "Whole Number": false
+              },
+              {
+                "Name": "color",
+                "Type": 5,
+                "Value": [
+                  0.35,
+                  1.0,
+                  0.4,
+                  1.0
+                ],
+                "Text": "",
+                "Brick": 0,
+                "Whole Number": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 1081,
+      "name": "Blue Wall Button",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0.4499999999999999,
+          1.45,
+          -2.445
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.03,
+          0.16
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.35,
+                0.55,
+                1.0,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.5,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.5
+          }
+        },
+        {
+          "type": "InteractiveButton",
+          "enabled": true,
+          "data": {
+            "Mode": 0,
+            "Press Depth": 0.012,
+            "Buzz": 0.5,
+            "On": false
+          }
+        },
+        {
+          "type": "Sound",
+          "enabled": true,
+          "data": {
+            "Sound Type": 1,
+            "Clip": "Assets/Media/Click.wav",
+            "Stream Source": 0,
+            "Volume": 0.6,
+            "Loop": false,
+            "Play On Start": false,
+            "Spatial (3D)": true,
+            "Range": 15.0
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/PokeWall.lua",
+            "Props": [
+              {
+                "Name": "light",
+                "Type": 6,
+                "Value": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "Text": "",
+                "Brick": 1002,
+                "Whole Number": false
+              },
+              {
+                "Name": "color",
+                "Type": 5,
+                "Value": [
+                  0.35,
+                  0.55,
+                  1.0,
+                  1.0
+                ],
+                "Text": "",
+                "Brick": 0,
+                "Whole Number": false
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "ui": [
+    {
+      "data": {
+        "Canvas Size": [
+          800.0,
+          450.0
+        ],
+        "Clickable": true,
+        "Draw On Top": false,
+        "Face Camera": false,
+        "Follow Brick": 0,
+        "Pixels Per Unit": 200.0,
+        "Position": [
+          0.0,
+          2.0,
+          0.0
+        ],
+        "Reference Resolution": [
+          1920.0,
+          1080.0
+        ],
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale Mode": 1,
+        "Sort Order": 0,
+        "Space": 0,
+        "Texture Quality": 1.5,
+        "Visible": true
+      },
+      "elements": [
+        {
+          "data": {
+            "Align": 0,
+            "Anchor": 6,
+            "Background": [
+              0.05,
+              0.06,
+              0.08,
+              0.55
+            ],
+            "Blocks Clicks": false,
+            "Border Color": [
+              1.0,
+              1.0,
+              1.0,
+              0.6
+            ],
+            "Border Width": 0.0,
+            "Check Color": [
+              0.3,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "Color": [
+              0.05,
+              0.06,
+              0.08,
+              0.55
+            ],
+            "Corner Radius": 8.0,
+            "Event Brick": 0,
+            "Event Function": "",
+            "Fill Color": [
+              0.3,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "Font Size": 22.0,
+            "Handle Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Hover Color": [
+              0.24,
+              0.26,
+              0.31,
+              0.95
+            ],
+            "Image": "",
+            "Interactable": true,
+            "Margins": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Max": 1.0,
+            "Min": 0.0,
+            "On": false,
+            "Position": [
+              20.0,
+              -20.0
+            ],
+            "Preserve Aspect": false,
+            "Pressed Color": [
+              0.1,
+              0.11,
+              0.13,
+              1.0
+            ],
+            "Size": [
+              1180.0,
+              48.0
+            ],
+            "Text": "No headset: the mouse looks, WASD walks, click to pick up / let go (Escape frees the cursor).  Headset: start with --VR",
+            "Text Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Type": 1,
+            "Value": 0.5,
+            "Visible": true,
+            "Whole Numbers": false
+          },
+          "id": 7100000000000002,
+          "name": "Hint"
+        }
+      ],
+      "id": 7100000000000001,
+      "name": "Help"
+    }
+  ]
+}

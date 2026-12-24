@@ -1,0 +1,9 @@
+build/
+tmp/
+ThirdParty/ffmpeg/src/
+ThirdParty/ffmpeg/obj-*/
+# made by ThirdParty/toolchain/get_windows_toolchain.sh (~370 MB) - it comes with the Windows download
+ThirdParty/toolchain/downloads/
+ThirdParty/toolchain/unpack/
+ThirdParty/toolchain/windows-x64/
+ThirdParty/glfw/linux-work/

@@ -1,0 +1,11 @@
+{
+  "name": "VR Interaction Lab",
+  "description": "VR with real hands: press buttons, slide sliders, grab, throw and snap things. Without a headset it plays with mouse + keyboard.",
+  "preview": "TemplatePreview.png",
+  "engine": "1.1.0",
+  "order": 2,
+  "settings": {
+    "Graphics API": 1,
+    "Include VR Libraries": true
+  }
+}

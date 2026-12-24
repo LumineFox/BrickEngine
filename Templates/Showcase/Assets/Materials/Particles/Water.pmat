@@ -1,0 +1,21 @@
+{
+  "format": "ParticleMaterial",
+  "Shader": "Shaders/Particles/Lit.glsl",
+  "Blend Mode": 2,
+  "Transparency Layer": 0,
+  "Values": {
+    "u_Wrap": [
+      0.3,
+      0,
+      0,
+      0
+    ],
+    "u_Tint": [
+      0.35,
+      0.62,
+      1.0,
+      0.95
+    ]
+  },
+  "Textures": {}
+}

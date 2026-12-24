@@ -1,0 +1,8 @@
+{
+  "format": "ParticleMaterial",
+  "Shader": "Shaders/Particles/Unlit.glsl",
+  "Blend Mode": 3,
+  "Transparency Layer": 0,
+  "Values": { "u_Brightness": [1.8, 0, 0, 0] },
+  "Textures": { "u_ParticleTexture": "Assets/Textures/Particles/Spark.png" }
+}

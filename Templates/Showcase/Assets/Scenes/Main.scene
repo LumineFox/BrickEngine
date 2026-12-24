@@ -1,0 +1,2348 @@
+{
+  "format": "BrickScene",
+  "version": 1,
+  "name": "Main",
+  "bricks": [
+    {
+      "id": 1000,
+      "name": "Scene Settings",
+      "active": true,
+      "hidden": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "SceneSettings",
+          "enabled": true,
+          "data": {
+            "Sky": 0,
+            "Sky Shader": "Shaders/Skybox.glsl",
+            "Sky Values": {},
+            "Sky Textures": {},
+            "Background": [
+              0.19,
+              0.3,
+              0.47,
+              1.0
+            ],
+            "Source": 2,
+            "Intensity": 1.0,
+            "Fog": 2,
+            "Match Horizon": true,
+            "Fog Color": [
+              0.62,
+              0.68,
+              0.76
+            ],
+            "Start": 15.0,
+            "End": 90.0,
+            "Density": 0.015,
+            "Auto Bake": true,
+            "Shadow Resolution": 1,
+            "Ambient Color": [
+              0.22,
+              0.24,
+              0.28
+            ],
+            "Sky Light": [
+              0.3,
+              0.38,
+              0.5
+            ],
+            "Ground Light": [
+              0.16,
+              0.15,
+              0.14
+            ],
+            "Use Post Processing": true,
+            "Anti-aliasing (FXAA)": true,
+            "Ambient Occlusion": true,
+            "AO Intensity": 1.2,
+            "AO Radius": 0.6,
+            "Bloom": true,
+            "Bloom Threshold": 0.9,
+            "Bloom Intensity": 1.0,
+            "Bloom Radius": 5,
+            "Bloom Tint": [
+              1,
+              1,
+              1
+            ],
+            "Color Grading": true,
+            "Exposure": 0.0,
+            "Contrast": 0.1,
+            "Saturation": 0.15,
+            "Brightness": 0.0,
+            "Hue Shift": 0.0,
+            "Temperature": 0.05,
+            "Tint": 0.0,
+            "Color Filter": [
+              1,
+              1,
+              1
+            ],
+            "Look": 0,
+            "Vignette": true,
+            "Vignette Intensity": 0.3,
+            "Vignette Smoothness": 0.5,
+            "Vignette Roundness": 1.0,
+            "Vignette Color": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 1001,
+      "name": "Main Camera",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          3.5,
+          9
+        ],
+        "rotation": [
+          -16,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Camera",
+          "enabled": true,
+          "data": {
+            "Orthographic": false,
+            "Field Of View": 60.0,
+            "Near": 0.1,
+            "Far": 1000.0,
+            "Background": [
+              0.19,
+              0.3,
+              0.47,
+              1.0
+            ],
+            "Depth": 0,
+            "Stream To": "",
+            "Resolution Width": 0,
+            "Resolution Height": 0,
+            "Frame Rate": 0.0,
+            "Clear With": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "name": "Directional Light",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          6,
+          0
+        ],
+        "rotation": [
+          -50,
+          -30,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "enabled": true,
+          "data": {
+            "Type": 0,
+            "Color": [
+              1.0,
+              0.96,
+              0.9
+            ],
+            "Intensity": 1.2,
+            "Range": 10.0,
+            "Cast Shadows": true,
+            "Shadow Strength": 0.85,
+            "Shadow Distance": 18.0,
+            "Shadow Softness": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "name": "Ground",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          2,
+          1,
+          2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 2,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.55,
+                0.57,
+                0.6,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.25,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "MeshCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "name": "Spinning Brick",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -2.5,
+          1.2,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 4,
+            "Cast Shadows": true,
+            "Model": "Assets/Models/Brick.obj"
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.85,
+                0.12,
+                0.1,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.8,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "Spinner",
+          "enabled": true,
+          "data": {
+            "Degrees Per Second": [
+              0,
+              90,
+              0
+            ],
+            "Bob Height": 0.25,
+            "Bob Speed": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "name": "Bouncy Ball",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0.5,
+          5,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 1,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                1.0,
+                0.78,
+                0.34,
+                1.0
+              ],
+              "u_Metallic": [
+                1.0,
+                0,
+                0,
+                0
+              ],
+              "u_Smoothness": [
+                0.85,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {},
+            "Material File": "Assets/Materials/Gold.mat"
+          }
+        },
+        {
+          "type": "SphereCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Radius": 0.5,
+            "Bounciness": 0.7,
+            "Friction": 0.2
+          }
+        },
+        {
+          "type": "DynamicBone",
+          "enabled": true,
+          "data": {
+            "Mass": 1.0,
+            "Drag": 0.05,
+            "Use Gravity": true,
+            "Is Kinematic": false,
+            "Velocity": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "type": "Sound",
+          "enabled": true,
+          "data": {
+            "Sound Type": 1,
+            "Clip": "Assets/Media/Click.wav",
+            "Stream Source": 0,
+            "Volume": 0.6,
+            "Loop": false,
+            "Play On Start": false,
+            "Spatial (3D)": true,
+            "Range": 30.0
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/ClickOnHit.lua",
+            "Props": []
+          }
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "name": "Tower",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          3,
+          0,
+          -1
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    },
+    {
+      "id": 1007,
+      "name": "Base",
+      "active": true,
+      "parent": 1006,
+      "transform": {
+        "position": [
+          0,
+          0.5,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Toon.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.25,
+                0.5,
+                0.95,
+                1.0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "id": 1008,
+      "name": "Middle",
+      "active": true,
+      "parent": 1006,
+      "transform": {
+        "position": [
+          0,
+          1.5,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.75,
+          1,
+          0.75
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 3,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Toon.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.35,
+                0.75,
+                1.0,
+                1.0
+              ]
+            },
+            "Textures": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": 1009,
+      "name": "Top",
+      "active": true,
+      "parent": 1008,
+      "transform": {
+        "position": [
+          0,
+          0.9,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.2,
+          0.6,
+          1.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 1,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Toon.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                1.0,
+                0.95,
+                0.85,
+                1.0
+              ]
+            },
+            "Textures": {},
+            "Material File": "Assets/Materials/Gold.mat"
+          }
+        }
+      ]
+    },
+    {
+      "id": 1010,
+      "name": "Point Light",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          3,
+          3,
+          1.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "enabled": true,
+          "data": {
+            "Type": 1,
+            "Color": [
+              0.4,
+              0.7,
+              1.0
+            ],
+            "Intensity": 2.0,
+            "Range": 6.0,
+            "Cast Shadows": false,
+            "Shadow Strength": 0.85,
+            "Shadow Distance": 30.0,
+            "Shadow Softness": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1011,
+      "name": "Ball Spawner",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -1.0,
+          6.0,
+          -1.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "BallSpawner",
+          "enabled": true,
+          "data": {
+            "Every Seconds": 0.75,
+            "Lifetime": 4.0,
+            "Spread": 1.5,
+            "Max Balls": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": 1012,
+      "name": "Skinned Noodle",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          1.3,
+          0,
+          1.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Skinmesh",
+          "enabled": true,
+          "data": {
+            "Foundation (.sf)": "Assets/Models/Noodle.sf",
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Toon.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.35,
+                0.85,
+                0.45,
+                1.0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "SkinSkeleton",
+          "enabled": true,
+          "data": {
+            "Show Bones": true,
+            "Highlight Bone": -1,
+            "Bones": [
+              {
+                "Name": "Root",
+                "Parent": -1,
+                "Position": [
+                  0,
+                  0,
+                  0
+                ],
+                "Rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "Scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "Name": "Mid",
+                "Parent": 0,
+                "Position": [
+                  0,
+                  1,
+                  0
+                ],
+                "Rotation": [
+                  0,
+                  0,
+                  30
+                ],
+                "Scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "Name": "Tip",
+                "Parent": 1,
+                "Position": [
+                  0,
+                  1,
+                  0
+                ],
+                "Rotation": [
+                  0,
+                  0,
+                  40
+                ],
+                "Scale": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "Foundation": "Assets/Models/Noodle.sf",
+            "Structure": "e9e66ff9e4f21d05"
+          }
+        },
+        {
+          "type": "NoodleWiggle",
+          "enabled": true,
+          "data": {
+            "Speed": 2.0,
+            "Degrees": 35.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 1013,
+      "name": "Brick Wall",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          1.25,
+          -3.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          6,
+          2.5,
+          0.4
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                1,
+                1,
+                1,
+                1.0
+              ],
+              "u_Smoothness": [
+                1.0,
+                0,
+                0,
+                0
+              ],
+              "u_NormalStrength": [
+                1.0,
+                0,
+                0,
+                0
+              ],
+              "u_HeightScale": [
+                0.06,
+                0,
+                0,
+                0
+              ],
+              "u_Tiling": [
+                3.0,
+                1.25,
+                0,
+                0
+              ]
+            },
+            "Textures": {
+              "u_AlbedoMap": "Assets/Textures/BrickWall_Albedo.png",
+              "u_NormalMap": "Assets/Textures/BrickWall_Normal.png",
+              "u_HeightMap": "Assets/Textures/BrickWall_Height.png",
+              "u_MetalSmoothMap": "Assets/Textures/BrickWall_MetalSmooth.png"
+            }
+          }
+        },
+        {
+          "type": "BoxCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Size": [
+              1,
+              1,
+              1
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "id": 1014,
+      "name": "Glass Panel",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -1.7,
+          1.0,
+          1.9
+        ],
+        "rotation": [
+          0,
+          25,
+          0
+        ],
+        "scale": [
+          1.4,
+          2.0,
+          0.05
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": false
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 2,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.55,
+                0.8,
+                1.0,
+                1.0
+              ],
+              "u_Opacity": [
+                0.3,
+                0,
+                0,
+                0
+              ],
+              "u_Smoothness": [
+                0.95,
+                0,
+                0,
+                0
+              ]
+            },
+            "Textures": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": 1015,
+      "name": "Security Camera",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          4,
+          3,
+          3
+        ],
+        "rotation": [
+          -26.6,
+          53.1,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Camera",
+          "enabled": true,
+          "data": {
+            "Orthographic": false,
+            "Field Of View": 55.0,
+            "Near": 0.1,
+            "Far": 200.0,
+            "Background": [
+              0.1,
+              0.12,
+              0.16,
+              1.0
+            ],
+            "Depth": -1,
+            "Stream To": "Assets/Textures/SecurityCam.stex",
+            "Resolution Width": 320,
+            "Resolution Height": 180,
+            "Frame Rate": 0.0,
+            "Clear With": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 1016,
+      "name": "Monitor",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          1.6,
+          1.5,
+          -3.27
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.6,
+          0.9,
+          0.04
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": false
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Unlit.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                1,
+                1,
+                1,
+                1.0
+              ]
+            },
+            "Textures": {
+              "u_Texture": "Assets/Textures/SecurityCam.stex"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 1017,
+      "name": "Lua Orbiter",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          4.6,
+          2.2,
+          -1
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.35,
+          0.35,
+          0.35
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 1,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Unlit.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                0.2,
+                0.9,
+                1.0,
+                1.0
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/Orbiter.lua",
+            "Props": [
+              {
+                "Name": "target",
+                "Type": 6,
+                "Value": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "Text": "",
+                "Brick": 1006,
+                "Whole Number": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 1018,
+      "name": "Spot Light",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0.6,
+          3.4,
+          -0.2
+        ],
+        "rotation": [
+          -40.1,
+          15.7,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "enabled": true,
+          "data": {
+            "Type": 2,
+            "Color": [
+              1.0,
+              0.45,
+              0.12
+            ],
+            "Intensity": 5.0,
+            "Range": 8.0,
+            "Spot Angle": 45.0,
+            "Spot Softness": 0.35,
+            "Cast Shadows": false,
+            "Shadow Strength": 0.85,
+            "Shadow Distance": 30.0,
+            "Shadow Softness": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1019,
+      "name": "TV",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -4.3,
+          1.5,
+          0.9
+        ],
+        "rotation": [
+          0,
+          55,
+          0
+        ],
+        "scale": [
+          1.6,
+          0.9,
+          0.08
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Unlit.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                1,
+                1,
+                1,
+                1
+              ]
+            },
+            "Textures": {
+              "u_Texture": "Assets/Media/Sample.stex"
+            }
+          }
+        },
+        {
+          "type": "AnimatedTexture",
+          "enabled": true,
+          "data": {
+            "Source": "Assets/Media/Sample.mp4",
+            "Stream To": "Assets/Media/Sample.stex",
+            "Play On Start": true,
+            "Loop": true,
+            "Speed": 1.0,
+            "Preview In Editor": true,
+            "Max Width": 1280
+          }
+        },
+        {
+          "type": "Sound",
+          "enabled": true,
+          "data": {
+            "Sound Type": 0,
+            "Clip": "",
+            "Stream Source": 0,
+            "Volume": 0.35,
+            "Loop": false,
+            "Play On Start": true,
+            "Spatial (3D)": true,
+            "Range": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 1020,
+      "name": "GIF Sign",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          4.2,
+          2.4,
+          -2.2
+        ],
+        "rotation": [
+          0,
+          -30,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.08
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Unlit.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                1,
+                1,
+                1,
+                1
+              ]
+            },
+            "Textures": {
+              "u_Texture": "Assets/Media/SampleGif.stex"
+            }
+          }
+        },
+        {
+          "type": "AnimatedTexture",
+          "enabled": true,
+          "data": {
+            "Source": "Assets/Media/Sample.gif",
+            "Stream To": "Assets/Media/SampleGif.stex",
+            "Play On Start": true,
+            "Loop": true,
+            "Speed": 1.0,
+            "Preview In Editor": true,
+            "Max Width": 1280
+          }
+        }
+      ]
+    },
+    {
+      "id": 1021,
+      "name": "Animated Cube",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0.6,
+          0.5,
+          3.4
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 0,
+            "Cast Shadows": true
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Toon.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                1.0,
+                0.55,
+                0.2,
+                1
+              ]
+            },
+            "Textures": {}
+          }
+        },
+        {
+          "type": "Animator",
+          "enabled": true,
+          "data": {
+            "Controller": "Assets/Animations/CubeController.controller",
+            "Animation": "",
+            "Play On Start": true,
+            "Speed": 1.0
+          }
+        },
+        {
+          "type": "LuaScript",
+          "enabled": true,
+          "data": {
+            "Script": "Assets/Scripts/JumpOnKey.lua",
+            "Props": []
+          }
+        }
+      ]
+    },
+    {
+      "id": 1022,
+      "name": "Campfire",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -2.7,
+          0.05,
+          3.4
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "ParticleSystem",
+          "enabled": true,
+          "data": {
+            "Start Lifetime": [
+              0.6,
+              1.1
+            ],
+            "Start Speed": [
+              0.6,
+              1.4
+            ],
+            "Start Size": [
+              0.45,
+              0.8
+            ],
+            "Start Rotation": [
+              0,
+              360
+            ],
+            "Start Color": [
+              1.0,
+              0.45,
+              0.08,
+              1.0
+            ],
+            "Random Between Two Colors": true,
+            "Start Color 2": [
+              1.0,
+              0.22,
+              0.02,
+              1.0
+            ],
+            "Max Particles": 200,
+            "Emission": true,
+            "Rate Over Time": 45,
+            "Shape": true,
+            "Shape Type": 0,
+            "Radius": 0.25,
+            "Angle": 8,
+            "Color over Lifetime": true,
+            "Lifetime Colors": [
+              {
+                "Time": 0,
+                "Color": [
+                  1,
+                  1,
+                  0.6,
+                  0
+                ]
+              },
+              {
+                "Time": 0.12,
+                "Color": [
+                  1,
+                  0.9,
+                  0.5,
+                  0.95
+                ]
+              },
+              {
+                "Time": 0.55,
+                "Color": [
+                  1,
+                  0.6,
+                  0.3,
+                  0.6
+                ]
+              },
+              {
+                "Time": 1,
+                "Color": [
+                  0.5,
+                  0.1,
+                  0.05,
+                  0
+                ]
+              }
+            ],
+            "Size over Lifetime": true,
+            "Size Curve": 1,
+            "Size Start": 1.0,
+            "Size End": 0.25,
+            "Rotation over Lifetime": true,
+            "Angular Velocity": [
+              -60,
+              60
+            ],
+            "Noise": true,
+            "Noise Strength": 0.5,
+            "Noise Frequency": 1.2,
+            "Noise Scroll Speed": 0.8,
+            "Lights": true,
+            "Light Ratio": 0.15,
+            "Max Lights": 1,
+            "Light Range": 4.0,
+            "Light Intensity": 2.0,
+            "Particle Material": "Assets/Materials/Particles/Fire.pmat",
+            "Sort": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 1023,
+      "name": "Smoke",
+      "active": true,
+      "parent": 1022,
+      "transform": {
+        "position": [
+          0,
+          0.6,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "ParticleSystem",
+          "enabled": true,
+          "data": {
+            "Start Lifetime": [
+              2.5,
+              3.5
+            ],
+            "Start Speed": [
+              0.5,
+              0.9
+            ],
+            "Start Size": [
+              0.5,
+              0.8
+            ],
+            "Start Rotation": [
+              0,
+              360
+            ],
+            "Start Color": [
+              0.45,
+              0.43,
+              0.42,
+              0.55
+            ],
+            "Simulation Space": 1,
+            "Max Particles": 150,
+            "Rate Over Time": 9,
+            "Shape Type": 0,
+            "Radius": 0.15,
+            "Angle": 12,
+            "Force over Lifetime": true,
+            "Force": [
+              0.25,
+              0.15,
+              0.0
+            ],
+            "Force Space": 1,
+            "Color over Lifetime": true,
+            "Lifetime Colors": [
+              {
+                "Time": 0,
+                "Color": [
+                  1,
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "Time": 0.2,
+                "Color": [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "Time": 1,
+                "Color": [
+                  1,
+                  1,
+                  1,
+                  0
+                ]
+              }
+            ],
+            "Size over Lifetime": true,
+            "Size Curve": 3,
+            "Size Start": 0.6,
+            "Size End": 2.6,
+            "Rotation over Lifetime": true,
+            "Angular Velocity": [
+              -25,
+              25
+            ],
+            "Texture Sheet Animation": true,
+            "Tiles X": 2,
+            "Tiles Y": 2,
+            "Cycles": 0.0,
+            "Random Start Frame": true,
+            "Particle Material": "Assets/Materials/Particles/Smoke.pmat",
+            "Sort": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": 1024,
+      "name": "Embers",
+      "active": true,
+      "parent": 1022,
+      "transform": {
+        "position": [
+          0,
+          0.15,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "ParticleSystem",
+          "enabled": true,
+          "data": {
+            "Start Lifetime": [
+              1.2,
+              2.2
+            ],
+            "Start Speed": [
+              1.5,
+              3.0
+            ],
+            "Start Size": [
+              0.04,
+              0.08
+            ],
+            "Start Color": [
+              1.0,
+              0.7,
+              0.3,
+              1.0
+            ],
+            "Gravity": -0.05,
+            "Simulation Space": 1,
+            "Max Particles": 100,
+            "Rate Over Time": 7,
+            "Shape Type": 0,
+            "Radius": 0.2,
+            "Angle": 25,
+            "Noise": true,
+            "Noise Strength": 1.2,
+            "Noise Frequency": 1.5,
+            "Noise Scroll Speed": 0.5,
+            "Limit Velocity over Lifetime": true,
+            "Speed Limit": 1.0,
+            "Dampen": 0.15,
+            "Color over Lifetime": true,
+            "Lifetime Colors": [
+              {
+                "Time": 0,
+                "Color": [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "Time": 0.7,
+                "Color": [
+                  1,
+                  0.5,
+                  0.2,
+                  1
+                ]
+              },
+              {
+                "Time": 1,
+                "Color": [
+                  1,
+                  0.2,
+                  0.1,
+                  0
+                ]
+              }
+            ],
+            "Trails": true,
+            "Trail Lifetime": 0.25,
+            "Min Vertex Distance": 0.03,
+            "Trail Width": 1.0,
+            "Particle Material": "Assets/Materials/Particles/Sparks.pmat"
+          }
+        }
+      ]
+    },
+    {
+      "id": 1025,
+      "name": "Fountain",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          3.3,
+          0.05,
+          2.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "ParticleSystem",
+          "enabled": true,
+          "data": {
+            "Start Lifetime": [
+              1.8,
+              2.4
+            ],
+            "Start Speed": [
+              5.0,
+              5.8
+            ],
+            "Start Size": [
+              0.1,
+              0.16
+            ],
+            "Start Color": [
+              0.85,
+              0.93,
+              1.0,
+              0.9
+            ],
+            "Gravity": 1.0,
+            "Simulation Space": 1,
+            "Max Particles": 600,
+            "Rate Over Time": 120,
+            "Shape Type": 0,
+            "Radius": 0.05,
+            "Angle": 6,
+            "Collision": true,
+            "Collide With": 2,
+            "Plane Height": 0.0,
+            "Bounce": 0.3,
+            "Surface Dampen": 0.5,
+            "Lifetime Loss": 0.35,
+            "Color over Lifetime": true,
+            "Lifetime Colors": [
+              {
+                "Time": 0,
+                "Color": [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "Time": 0.8,
+                "Color": [
+                  1,
+                  1,
+                  1,
+                  0.8
+                ]
+              },
+              {
+                "Time": 1,
+                "Color": [
+                  1,
+                  1,
+                  1,
+                  0
+                ]
+              }
+            ],
+            "Render Mode": 1,
+            "Length Scale": 1.5,
+            "Speed Scale": 0.04,
+            "Particle Material": "Assets/Materials/Particles/Water.pmat"
+          }
+        }
+      ]
+    },
+    {
+      "id": 1026,
+      "name": "Fireworks",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          -4.2,
+          0.1,
+          -2.4
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "ParticleSystem",
+          "enabled": true,
+          "data": {
+            "Duration": 1.6,
+            "Start Lifetime": [
+              0.9,
+              1.1
+            ],
+            "Start Speed": [
+              8.5,
+              9.5
+            ],
+            "Start Size": [
+              0.12,
+              0.12
+            ],
+            "Start Color": [
+              1.0,
+              0.15,
+              0.35,
+              1.0
+            ],
+            "Random Between Two Colors": true,
+            "Start Color 2": [
+              0.15,
+              0.55,
+              1.0,
+              1.0
+            ],
+            "Gravity": 0.6,
+            "Simulation Space": 1,
+            "Max Particles": 20,
+            "Emission": true,
+            "Rate Over Time": 0,
+            "Bursts": [
+              {
+                "Time": 0.0,
+                "Count": 1,
+                "Cycles": 1,
+                "Interval": 1.0,
+                "Probability": 1.0
+              }
+            ],
+            "Shape Type": 0,
+            "Radius": 0.0,
+            "Angle": 6,
+            "Trails": true,
+            "Trail Lifetime": 0.35,
+            "Min Vertex Distance": 0.08,
+            "Trail Width": 0.8,
+            "Sub Emitters": true,
+            "Sub Emitter List": [
+              {
+                "Event": 1,
+                "Particle System": 1027,
+                "Count": 90,
+                "Probability": 1.0,
+                "Inherit Color": true
+              }
+            ],
+            "Particle Material": "Assets/Materials/Particles/Fireworks.pmat"
+          }
+        }
+      ]
+    },
+    {
+      "id": 1027,
+      "name": "Explosion",
+      "active": true,
+      "parent": 1026,
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "ParticleSystem",
+          "enabled": true,
+          "data": {
+            "Looping": false,
+            "Play On Start": false,
+            "Start Lifetime": [
+              1.0,
+              1.6
+            ],
+            "Start Speed": [
+              4.0,
+              6.0
+            ],
+            "Start Size": [
+              0.1,
+              0.16
+            ],
+            "Gravity": 0.35,
+            "Simulation Space": 1,
+            "Max Particles": 600,
+            "Emission": false,
+            "Rate Over Time": 0,
+            "Shape Type": 6,
+            "Limit Velocity over Lifetime": true,
+            "Speed Limit": 0.0,
+            "Dampen": 0.0,
+            "Drag": 1.6,
+            "Color over Lifetime": true,
+            "Lifetime Colors": [
+              {
+                "Time": 0,
+                "Color": [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "Time": 0.6,
+                "Color": [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "Time": 1,
+                "Color": [
+                  1,
+                  0.6,
+                  0.3,
+                  0
+                ]
+              }
+            ],
+            "Trails": true,
+            "Trail Lifetime": 0.3,
+            "Min Vertex Distance": 0.05,
+            "Trail Width": 0.7,
+            "Die With Particles": false,
+            "Particle Material": "Assets/Materials/Particles/Fireworks.pmat"
+          }
+        }
+      ]
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "data": {
+            "Always On Top": false,
+            "Camera": 0,
+            "Can Close": true,
+            "Open On Start": false,
+            "Resizable": true,
+            "Scene": "Assets/Scenes/SettingsWindow.scene",
+            "Show UI": true,
+            "Size": [
+              560.0,
+              420.0
+            ],
+            "Title": "Settings"
+          },
+          "enabled": true,
+          "type": "WindowPopup"
+        },
+        {
+          "data": {
+            "Props": [],
+            "Script": "Assets/Scripts/SettingsLink.lua"
+          },
+          "enabled": true,
+          "type": "LuaScript"
+        }
+      ],
+      "id": 6524658866655110,
+      "name": "Settings Window",
+      "parent": 0,
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "ui": [
+    {
+      "data": {
+        "Canvas Size": [
+          800.0,
+          450.0
+        ],
+        "Clickable": true,
+        "Draw On Top": false,
+        "Face Camera": false,
+        "Follow Brick": 0,
+        "Pixels Per Unit": 200.0,
+        "Position": [
+          0.0,
+          2.0,
+          0.0
+        ],
+        "Reference Resolution": [
+          1920.0,
+          1080.0
+        ],
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale Mode": 1,
+        "Sort Order": 0,
+        "Space": 0,
+        "Texture Quality": 1.5,
+        "Visible": true
+      },
+      "elements": [
+        {
+          "data": {
+            "Align": 0,
+            "Anchor": 0,
+            "Background": [
+              0.05,
+              0.06,
+              0.08,
+              0.55
+            ],
+            "Blocks Clicks": false,
+            "Border Color": [
+              1.0,
+              1.0,
+              1.0,
+              0.6
+            ],
+            "Border Width": 0.0,
+            "Check Color": [
+              0.3,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "Color": [
+              0.05,
+              0.06,
+              0.08,
+              0.55
+            ],
+            "Corner Radius": 8.0,
+            "Event Brick": 0,
+            "Event Function": "",
+            "Fill Color": [
+              0.3,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "Font Size": 24.0,
+            "Handle Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Hover Color": [
+              0.24,
+              0.26,
+              0.31,
+              0.95
+            ],
+            "Image": "",
+            "Interactable": true,
+            "Margins": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Max": 1.0,
+            "Min": 0.0,
+            "On": false,
+            "Position": [
+              20.0,
+              20.0
+            ],
+            "Preserve Aspect": false,
+            "Pressed Color": [
+              0.1,
+              0.11,
+              0.13,
+              1.0
+            ],
+            "Size": [
+              640.0,
+              48.0
+            ],
+            "Text": "Press Play, then Open Settings (top right)",
+            "Text Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Type": 1,
+            "Value": 0.5,
+            "Visible": true,
+            "Whole Numbers": false
+          },
+          "id": 708312606172981,
+          "name": "Info"
+        },
+        {
+          "data": {
+            "Align": 1,
+            "Anchor": 2,
+            "Background": [
+              0.18,
+              0.2,
+              0.24,
+              0.95
+            ],
+            "Blocks Clicks": true,
+            "Border Color": [
+              1.0,
+              1.0,
+              1.0,
+              0.6
+            ],
+            "Border Width": 0.0,
+            "Check Color": [
+              0.3,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "Color": [
+              0.18,
+              0.2,
+              0.24,
+              0.95
+            ],
+            "Corner Radius": 8.0,
+            "Event Brick": 6524658866655110,
+            "Event Function": "ToggleSettings",
+            "Fill Color": [
+              0.3,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "Font Size": 24.0,
+            "Handle Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Hover Color": [
+              0.24,
+              0.26,
+              0.31,
+              0.95
+            ],
+            "Image": "",
+            "Interactable": true,
+            "Margins": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Max": 1.0,
+            "Min": 0.0,
+            "On": false,
+            "Position": [
+              -20.0,
+              20.0
+            ],
+            "Preserve Aspect": false,
+            "Pressed Color": [
+              0.1,
+              0.11,
+              0.13,
+              1.0
+            ],
+            "Size": [
+              240.0,
+              56.0
+            ],
+            "Text": "Open Settings",
+            "Text Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Type": 3,
+            "Value": 0.5,
+            "Visible": true,
+            "Whole Numbers": false
+          },
+          "id": 176160036483948,
+          "name": "Settings"
+        }
+      ],
+      "id": 6524557920354251,
+      "name": "HUD"
+    }
+  ]
+}

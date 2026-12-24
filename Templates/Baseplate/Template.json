@@ -1,0 +1,7 @@
+{
+  "name": "Baseplate",
+  "description": "An empty 512 x 512 grey baseplate with a camera, a sun and a sky. No scripts - start from nothing.",
+  "preview": "TemplatePreview.png",
+  "engine": "1.1.0",
+  "order": 1
+}

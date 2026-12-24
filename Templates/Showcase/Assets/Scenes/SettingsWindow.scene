@@ -1,0 +1,1287 @@
+{
+  "bricks": [
+    {
+      "active": true,
+      "components": [
+        {
+          "data": {
+            "Background": [
+              0.09,
+              0.1,
+              0.13,
+              1.0
+            ],
+            "Clear With": 1,
+            "Depth": 0,
+            "Far": 1000.0,
+            "Field Of View": 50.0,
+            "Frame Rate": 0.0,
+            "Near": 0.1,
+            "Orthographic": false,
+            "Resolution Height": 0,
+            "Resolution Width": 0,
+            "Stream To": ""
+          },
+          "enabled": true,
+          "type": "Camera"
+        }
+      ],
+      "id": 8829708293078540,
+      "name": "Window Camera",
+      "parent": 0,
+      "transform": {
+        "position": [
+          0.0,
+          1.1,
+          3.6
+        ],
+        "rotation": [
+          -10.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "data": {
+            "Cast Shadows": true,
+            "Color": [
+              1.0,
+              0.96,
+              0.9
+            ],
+            "Intensity": 1.3,
+            "Range": 10.0,
+            "Shadow Distance": 30.0,
+            "Shadow Softness": 1.5,
+            "Shadow Strength": 0.85,
+            "Spot Angle": 45.0,
+            "Spot Softness": 0.3,
+            "Type": 0
+          },
+          "enabled": true,
+          "type": "Light"
+        }
+      ],
+      "id": 1221550768222250,
+      "name": "Window Light",
+      "parent": 0,
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          -50.0,
+          30.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "data": {
+            "Cast Shadows": true,
+            "Mesh": 0,
+            "Model": ""
+          },
+          "enabled": true,
+          "type": "MeshRenderer"
+        },
+        {
+          "data": {
+            "Blend Mode": 0,
+            "Material File": "",
+            "Shader": "Shaders/Toon.glsl",
+            "Textures": {},
+            "Transparency Layer": 0,
+            "Values": {}
+          },
+          "enabled": true,
+          "type": "Material"
+        },
+        {
+          "data": {
+            "Bob Height": 0.0,
+            "Bob Speed": 2.0,
+            "Degrees Per Second": [
+              0.0,
+              90.0,
+              0.0
+            ]
+          },
+          "enabled": true,
+          "type": "Spinner"
+        }
+      ],
+      "id": 2993286873795520,
+      "name": "Preview",
+      "parent": 0,
+      "transform": {
+        "position": [
+          0.9,
+          0.55,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      }
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "data": {
+            "Props": [],
+            "Script": "Assets/Scripts/SettingsWindow.lua"
+          },
+          "enabled": true,
+          "type": "LuaScript"
+        }
+      ],
+      "id": 7600718913848088,
+      "name": "Settings Logic",
+      "parent": 0,
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "components": [
+        {
+          "data": {
+            "Props": [],
+            "Script": "Assets/Scripts/GPUInfo.lua"
+          },
+          "enabled": true,
+          "type": "LuaScript"
+        }
+      ],
+      "id": 3792138731342068,
+      "name": "GPU Info",
+      "parent": 0,
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "format": "BrickScene",
+  "name": "SettingsWindow",
+  "ui": [
+    {
+      "data": {
+        "Canvas Size": [
+          800.0,
+          450.0
+        ],
+        "Clickable": true,
+        "Draw On Top": false,
+        "Face Camera": false,
+        "Follow Brick": 0,
+        "Pixels Per Unit": 200.0,
+        "Position": [
+          0.0,
+          2.0,
+          0.0
+        ],
+        "Reference Resolution": [
+          560.0,
+          420.0
+        ],
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale Mode": 1,
+        "Sort Order": 0,
+        "Space": 0,
+        "Texture Quality": 1.5,
+        "Visible": true
+      },
+      "elements": [
+        {
+          "children": [
+            {
+              "data": {
+                "Align": 1,
+                "Anchor": 1,
+                "Background": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Blocks Clicks": false,
+                "Border Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  0.6
+                ],
+                "Border Width": 0.0,
+                "Check Color": [
+                  0.3,
+                  0.62,
+                  1.0,
+                  1.0
+                ],
+                "Color": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Corner Radius": 0.0,
+                "Event Brick": 0,
+                "Event Function": "",
+                "Fill Color": [
+                  0.3,
+                  0.62,
+                  1.0,
+                  1.0
+                ],
+                "Font Size": 30.0,
+                "Handle Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Hover Color": [
+                  0.24,
+                  0.26,
+                  0.31,
+                  0.95
+                ],
+                "Image": "",
+                "Interactable": true,
+                "Margins": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Max": 1.0,
+                "Min": 0.0,
+                "On": false,
+                "Position": [
+                  0.0,
+                  14.0
+                ],
+                "Preserve Aspect": false,
+                "Pressed Color": [
+                  0.1,
+                  0.11,
+                  0.13,
+                  1.0
+                ],
+                "Size": [
+                  268.0,
+                  40.0
+                ],
+                "Text": "Settings",
+                "Text Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Type": 1,
+                "Value": 0.5,
+                "Visible": true,
+                "Whole Numbers": false
+              },
+              "id": 5776990310234421,
+              "name": "Title"
+            },
+            {
+              "data": {
+                "Align": 0,
+                "Anchor": 1,
+                "Background": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Blocks Clicks": false,
+                "Border Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  0.6
+                ],
+                "Border Width": 0.0,
+                "Check Color": [
+                  0.3,
+                  0.62,
+                  1.0,
+                  1.0
+                ],
+                "Color": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Corner Radius": 0.0,
+                "Event Brick": 0,
+                "Event Function": "",
+                "Fill Color": [
+                  0.3,
+                  0.62,
+                  1.0,
+                  1.0
+                ],
+                "Font Size": 19.0,
+                "Handle Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Hover Color": [
+                  0.24,
+                  0.26,
+                  0.31,
+                  0.95
+                ],
+                "Image": "",
+                "Interactable": true,
+                "Margins": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Max": 1.0,
+                "Min": 0.0,
+                "On": false,
+                "Position": [
+                  0.0,
+                  70.0
+                ],
+                "Preserve Aspect": false,
+                "Pressed Color": [
+                  0.1,
+                  0.11,
+                  0.13,
+                  1.0
+                ],
+                "Size": [
+                  268.0,
+                  28.0
+                ],
+                "Text": "Volume",
+                "Text Color": [
+                  0.82,
+                  0.85,
+                  0.9,
+                  1.0
+                ],
+                "Type": 1,
+                "Value": 0.5,
+                "Visible": true,
+                "Whole Numbers": false
+              },
+              "id": 6225701090538894,
+              "name": "VolumeLabel"
+            },
+            {
+              "data": {
+                "Align": 1,
+                "Anchor": 1,
+                "Background": [
+                  0.18,
+                  0.2,
+                  0.24,
+                  1.0
+                ],
+                "Blocks Clicks": true,
+                "Border Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  0.6
+                ],
+                "Border Width": 0.0,
+                "Check Color": [
+                  0.3,
+                  0.62,
+                  1.0,
+                  1.0
+                ],
+                "Color": [
+                  0.18,
+                  0.2,
+                  0.24,
+                  1.0
+                ],
+                "Corner Radius": 6.0,
+                "Event Brick": 0,
+                "Event Function": "",
+                "Fill Color": [
+                  0.3,
+                  0.62,
+                  1.0,
+                  1.0
+                ],
+                "Font Size": 24.0,
+                "Handle Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Hover Color": [
+                  0.24,
+                  0.26,
+                  0.31,
+                  0.95
+                ],
+                "Image": "",
+                "Interactable": true,
+                "Margins": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Max": 1.0,
+                "Min": 0.0,
+                "On": false,
+                "Position": [
+                  0.0,
+                  102.0
+                ],
+                "Preserve Aspect": false,
+                "Pressed Color": [
+                  0.1,
+                  0.11,
+                  0.13,
+                  1.0
+                ],
+                "Size": [
+                  268.0,
+                  26.0
+                ],
+                "Text": "",
+                "Text Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Type": 5,
+                "Value": 1.0,
+                "Visible": true,
+                "Whole Numbers": false
+              },
+              "id": 1407864157459113,
+              "name": "Volume"
+            },
+            {
+              "data": {
+                "Align": 0,
+                "Anchor": 1,
+                "Background": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Blocks Clicks": false,
+                "Border Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  0.6
+                ],
+                "Border Width": 0.0,
+                "Check Color": [
+                  0.3,
+                  0.62,
+                  1.0,
+                  1.0
+                ],
+                "Color": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Corner Radius": 0.0,
+                "Event Brick": 0,
+                "Event Function": "",
+                "Fill Color": [
+                  0.3,
+                  0.62,
+                  1.0,
+                  1.0
+                ],
+                "Font Size": 19.0,
+                "Handle Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Hover Color": [
+                  0.24,
+                  0.26,
+                  0.31,
+                  0.95
+                ],
+                "Image": "",
+                "Interactable": true,
+                "Margins": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Max": 1.0,
+                "Min": 0.0,
+                "On": false,
+                "Position": [
+                  0.0,
+                  146.0
+                ],
+                "Preserve Aspect": false,
+                "Pressed Color": [
+                  0.1,
+                  0.11,
+                  0.13,
+                  1.0
+                ],
+                "Size": [
+                  268.0,
+                  28.0
+                ],
+                "Text": "Spin speed",
+                "Text Color": [
+                  0.82,
+                  0.85,
+                  0.9,
+                  1.0
+                ],
+                "Type": 1,
+                "Value": 0.5,
+                "Visible": true,
+                "Whole Numbers": false
+              },
+              "id": 734507908051293,
+              "name": "SpinLabel"
+            },
+            {
+              "data": {
+                "Align": 1,
+                "Anchor": 1,
+                "Background": [
+                  0.18,
+                  0.2,
+                  0.24,
+                  1.0
+                ],
+                "Blocks Clicks": true,
+                "Border Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  0.6
+                ],
+                "Border Width": 0.0,
+                "Check Color": [
+                  1.0,
+                  0.55,
+                  0.25,
+                  1.0
+                ],
+                "Color": [
+                  0.18,
+                  0.2,
+                  0.24,
+                  1.0
+                ],
+                "Corner Radius": 6.0,
+                "Event Brick": 0,
+                "Event Function": "",
+                "Fill Color": [
+                  1.0,
+                  0.55,
+                  0.25,
+                  1.0
+                ],
+                "Font Size": 24.0,
+                "Handle Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Hover Color": [
+                  0.24,
+                  0.26,
+                  0.31,
+                  0.95
+                ],
+                "Image": "",
+                "Interactable": true,
+                "Margins": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Max": 360.0,
+                "Min": 0.0,
+                "On": false,
+                "Position": [
+                  0.0,
+                  178.0
+                ],
+                "Preserve Aspect": false,
+                "Pressed Color": [
+                  0.1,
+                  0.11,
+                  0.13,
+                  1.0
+                ],
+                "Size": [
+                  268.0,
+                  26.0
+                ],
+                "Text": "",
+                "Text Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Type": 5,
+                "Value": 90.0,
+                "Visible": true,
+                "Whole Numbers": true
+              },
+              "id": 1436660017765861,
+              "name": "Spin"
+            },
+            {
+              "data": {
+                "Align": 0,
+                "Anchor": 1,
+                "Background": [
+                  0.18,
+                  0.2,
+                  0.24,
+                  1.0
+                ],
+                "Blocks Clicks": true,
+                "Border Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  0.6
+                ],
+                "Border Width": 0.0,
+                "Check Color": [
+                  0.3,
+                  0.62,
+                  1.0,
+                  1.0
+                ],
+                "Color": [
+                  0.18,
+                  0.2,
+                  0.24,
+                  1.0
+                ],
+                "Corner Radius": 5.0,
+                "Event Brick": 0,
+                "Event Function": "",
+                "Fill Color": [
+                  0.3,
+                  0.62,
+                  1.0,
+                  1.0
+                ],
+                "Font Size": 19.0,
+                "Handle Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Hover Color": [
+                  0.24,
+                  0.26,
+                  0.31,
+                  0.95
+                ],
+                "Image": "",
+                "Interactable": true,
+                "Margins": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Max": 1.0,
+                "Min": 0.0,
+                "On": false,
+                "Position": [
+                  0.0,
+                  226.0
+                ],
+                "Preserve Aspect": false,
+                "Pressed Color": [
+                  0.1,
+                  0.11,
+                  0.13,
+                  1.0
+                ],
+                "Size": [
+                  268.0,
+                  36.0
+                ],
+                "Text": "Fog in the main scene",
+                "Text Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Type": 4,
+                "Value": 0.5,
+                "Visible": true,
+                "Whole Numbers": false
+              },
+              "id": 4733338049981619,
+              "name": "Fog"
+            },
+            {
+              "data": {
+                "Align": 1,
+                "Anchor": 7,
+                "Background": [
+                  0.18,
+                  0.2,
+                  0.24,
+                  0.95
+                ],
+                "Blocks Clicks": true,
+                "Border Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  0.6
+                ],
+                "Border Width": 0.0,
+                "Check Color": [
+                  0.3,
+                  0.62,
+                  1.0,
+                  1.0
+                ],
+                "Color": [
+                  0.18,
+                  0.2,
+                  0.24,
+                  0.95
+                ],
+                "Corner Radius": 8.0,
+                "Event Brick": 0,
+                "Event Function": "",
+                "Fill Color": [
+                  0.3,
+                  0.62,
+                  1.0,
+                  1.0
+                ],
+                "Font Size": 22.0,
+                "Handle Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Hover Color": [
+                  0.24,
+                  0.26,
+                  0.31,
+                  0.95
+                ],
+                "Image": "",
+                "Interactable": true,
+                "Margins": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Max": 1.0,
+                "Min": 0.0,
+                "On": false,
+                "Position": [
+                  -70.0,
+                  -18.0
+                ],
+                "Preserve Aspect": false,
+                "Pressed Color": [
+                  0.1,
+                  0.11,
+                  0.13,
+                  1.0
+                ],
+                "Size": [
+                  124.0,
+                  48.0
+                ],
+                "Text": "Save",
+                "Text Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Type": 3,
+                "Value": 0.5,
+                "Visible": true,
+                "Whole Numbers": false
+              },
+              "id": 574042288165644,
+              "name": "Save"
+            },
+            {
+              "data": {
+                "Align": 1,
+                "Anchor": 7,
+                "Background": [
+                  0.18,
+                  0.2,
+                  0.24,
+                  0.95
+                ],
+                "Blocks Clicks": true,
+                "Border Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  0.6
+                ],
+                "Border Width": 0.0,
+                "Check Color": [
+                  0.3,
+                  0.62,
+                  1.0,
+                  1.0
+                ],
+                "Color": [
+                  0.18,
+                  0.2,
+                  0.24,
+                  0.95
+                ],
+                "Corner Radius": 8.0,
+                "Event Brick": 0,
+                "Event Function": "",
+                "Fill Color": [
+                  0.3,
+                  0.62,
+                  1.0,
+                  1.0
+                ],
+                "Font Size": 22.0,
+                "Handle Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Hover Color": [
+                  0.24,
+                  0.26,
+                  0.31,
+                  0.95
+                ],
+                "Image": "",
+                "Interactable": true,
+                "Margins": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Max": 1.0,
+                "Min": 0.0,
+                "On": false,
+                "Position": [
+                  70.0,
+                  -18.0
+                ],
+                "Preserve Aspect": false,
+                "Pressed Color": [
+                  0.1,
+                  0.11,
+                  0.13,
+                  1.0
+                ],
+                "Size": [
+                  124.0,
+                  48.0
+                ],
+                "Text": "Close",
+                "Text Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Type": 3,
+                "Value": 0.5,
+                "Visible": true,
+                "Whole Numbers": false
+              },
+              "id": 6971025219038163,
+              "name": "Close"
+            }
+          ],
+          "data": {
+            "Align": 1,
+            "Anchor": 3,
+            "Background": [
+              0.13,
+              0.14,
+              0.18,
+              0.94
+            ],
+            "Blocks Clicks": true,
+            "Border Color": [
+              1.0,
+              1.0,
+              1.0,
+              0.12
+            ],
+            "Border Width": 1.0,
+            "Check Color": [
+              0.3,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "Color": [
+              0.13,
+              0.14,
+              0.18,
+              0.94
+            ],
+            "Corner Radius": 10.0,
+            "Event Brick": 0,
+            "Event Function": "",
+            "Fill Color": [
+              0.3,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "Font Size": 24.0,
+            "Handle Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Hover Color": [
+              0.24,
+              0.26,
+              0.31,
+              0.95
+            ],
+            "Image": "",
+            "Interactable": true,
+            "Margins": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Max": 1.0,
+            "Min": 0.0,
+            "On": false,
+            "Position": [
+              16.0,
+              0.0
+            ],
+            "Preserve Aspect": false,
+            "Pressed Color": [
+              0.1,
+              0.11,
+              0.13,
+              1.0
+            ],
+            "Size": [
+              300.0,
+              388.0
+            ],
+            "Text": "",
+            "Text Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Type": 0,
+            "Value": 0.5,
+            "Visible": true,
+            "Whole Numbers": false
+          },
+          "id": 8445533407629635,
+          "name": "Panel"
+        },
+        {
+          "data": {
+            "Align": 1,
+            "Anchor": 8,
+            "Background": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Blocks Clicks": false,
+            "Border Color": [
+              1.0,
+              1.0,
+              1.0,
+              0.6
+            ],
+            "Border Width": 0.0,
+            "Check Color": [
+              0.3,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "Color": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Corner Radius": 0.0,
+            "Event Brick": 0,
+            "Event Function": "",
+            "Fill Color": [
+              0.3,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "Font Size": 15.0,
+            "Handle Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Hover Color": [
+              0.24,
+              0.26,
+              0.31,
+              0.95
+            ],
+            "Image": "",
+            "Interactable": true,
+            "Margins": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Max": 1.0,
+            "Min": 0.0,
+            "On": false,
+            "Position": [
+              -14.0,
+              -12.0
+            ],
+            "Preserve Aspect": false,
+            "Pressed Color": [
+              0.1,
+              0.11,
+              0.13,
+              1.0
+            ],
+            "Size": [
+              210.0,
+              48.0
+            ],
+            "Text": "This window plays its own scene",
+            "Text Color": [
+              1.0,
+              1.0,
+              1.0,
+              0.55
+            ],
+            "Type": 1,
+            "Value": 0.5,
+            "Visible": true,
+            "Whole Numbers": false
+          },
+          "id": 6550466786101888,
+          "name": "Hint"
+        },
+        {
+          "data": {
+            "Align": 1,
+            "Anchor": 2,
+            "Background": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Blocks Clicks": false,
+            "Border Color": [
+              1.0,
+              1.0,
+              1.0,
+              0.6
+            ],
+            "Border Width": 0.0,
+            "Check Color": [
+              0.3,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "Color": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Corner Radius": 0.0,
+            "Event Brick": 0,
+            "Event Function": "",
+            "Fill Color": [
+              0.3,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "Font Size": 13.0,
+            "Handle Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Hover Color": [
+              0.24,
+              0.26,
+              0.31,
+              0.95
+            ],
+            "Image": "",
+            "Interactable": true,
+            "Margins": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Max": 1.0,
+            "Min": 0.0,
+            "On": false,
+            "Position": [
+              -4.0,
+              10.0
+            ],
+            "Preserve Aspect": false,
+            "Pressed Color": [
+              0.1,
+              0.11,
+              0.13,
+              1.0
+            ],
+            "Size": [
+              236.0,
+              56.0
+            ],
+            "Text": "Running on ...",
+            "Text Color": [
+              1.0,
+              1.0,
+              1.0,
+              0.7
+            ],
+            "Type": 1,
+            "Value": 0.5,
+            "Visible": true,
+            "Whole Numbers": false
+          },
+          "id": 5890262394428077,
+          "name": "GPU Info"
+        }
+      ],
+      "id": 8503359520941163,
+      "name": "Settings"
+    }
+  ],
+  "version": 1
+}

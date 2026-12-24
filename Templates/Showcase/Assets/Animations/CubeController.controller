@@ -1,0 +1,55 @@
+{
+  "format": "AnimationController",
+  "default": "Idle",
+  "parameters": [
+    {
+      "name": "Jump",
+      "type": 3,
+      "default": 0
+    }
+  ],
+  "states": [
+    {
+      "name": "Idle",
+      "animation": "Assets/Animations/CubeIdle.anim",
+      "speed": 1,
+      "position": [
+        20,
+        60
+      ]
+    },
+    {
+      "name": "Jump",
+      "animation": "Assets/Animations/CubeJump.anim",
+      "speed": 1,
+      "position": [
+        200,
+        60
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "from": "Idle",
+      "to": "Jump",
+      "duration": 0.1,
+      "hasExitTime": false,
+      "exitTime": 1,
+      "conditions": [
+        {
+          "parameter": "Jump",
+          "op": 4,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "from": "Jump",
+      "to": "Idle",
+      "duration": 0.15,
+      "hasExitTime": true,
+      "exitTime": 1.0,
+      "conditions": []
+    }
+  ]
+}

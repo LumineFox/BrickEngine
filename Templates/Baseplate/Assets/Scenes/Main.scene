@@ -1,0 +1,309 @@
+{
+  "format": "BrickScene",
+  "version": 1,
+  "name": "Main",
+  "bricks": [
+    {
+      "id": 1000,
+      "name": "Scene Settings",
+      "active": true,
+      "hidden": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "SceneSettings",
+          "enabled": true,
+          "data": {
+            "Sky": 0,
+            "Sky Shader": "Shaders/Skybox.glsl",
+            "Sky Values": {},
+            "Sky Textures": {},
+            "Background": [
+              0.19,
+              0.3,
+              0.47,
+              1.0
+            ],
+            "Source": 2,
+            "Intensity": 1.0,
+            "Fog": 2,
+            "Match Horizon": true,
+            "Fog Color": [
+              0.62,
+              0.68,
+              0.76
+            ],
+            "Start": 15.0,
+            "End": 90.0,
+            "Density": 0.015,
+            "Auto Bake": true,
+            "Shadow Resolution": 1,
+            "Ambient Color": [
+              0.22,
+              0.24,
+              0.28
+            ],
+            "Sky Light": [
+              0.3,
+              0.38,
+              0.5
+            ],
+            "Ground Light": [
+              0.16,
+              0.15,
+              0.14
+            ],
+            "Use Post Processing": true,
+            "Anti-aliasing (FXAA)": true,
+            "Ambient Occlusion": true,
+            "AO Intensity": 1.2,
+            "AO Radius": 0.6,
+            "Bloom": true,
+            "Bloom Threshold": 0.9,
+            "Bloom Intensity": 1.0,
+            "Bloom Radius": 5,
+            "Bloom Tint": [
+              1,
+              1,
+              1
+            ],
+            "Color Grading": true,
+            "Exposure": 0.0,
+            "Contrast": 0.1,
+            "Saturation": 0.15,
+            "Brightness": 0.0,
+            "Hue Shift": 0.0,
+            "Temperature": 0.05,
+            "Tint": 0.0,
+            "Color Filter": [
+              1,
+              1,
+              1
+            ],
+            "Look": 0,
+            "Vignette": true,
+            "Vignette Intensity": 0.3,
+            "Vignette Smoothness": 0.5,
+            "Vignette Roundness": 1.0,
+            "Vignette Color": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 1001,
+      "name": "Main Camera",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          4,
+          12
+        ],
+        "rotation": [
+          -15,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Camera",
+          "enabled": true,
+          "data": {
+            "Orthographic": false,
+            "Field Of View": 60.0,
+            "Near": 0.1,
+            "Far": 1000.0,
+            "Background": [
+              0.19,
+              0.3,
+              0.47,
+              1.0
+            ],
+            "Depth": 0,
+            "Stream To": "",
+            "Resolution Width": 0,
+            "Resolution Height": 0,
+            "Frame Rate": 0.0,
+            "Clear With": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "name": "Sun",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          10,
+          0
+        ],
+        "rotation": [
+          -50,
+          -30,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "enabled": true,
+          "data": {
+            "Type": 0,
+            "Color": [
+              1.0,
+              0.96,
+              0.9
+            ],
+            "Intensity": 1.2,
+            "Range": 10.0,
+            "Cast Shadows": true,
+            "Shadow Strength": 0.85,
+            "Shadow Distance": 40.0,
+            "Shadow Softness": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "name": "Baseplate",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          51.2,
+          1,
+          51.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "enabled": true,
+          "data": {
+            "Mesh": 2,
+            "Cast Shadows": false
+          }
+        },
+        {
+          "type": "Material",
+          "enabled": true,
+          "data": {
+            "Shader": "Shaders/Cornerstone.glsl",
+            "Blend Mode": 0,
+            "Transparency Layer": 0,
+            "Values": {
+              "u_Color": [
+                1,
+                1,
+                1,
+                1.0
+              ],
+              "u_Smoothness": [
+                0.2,
+                0,
+                0,
+                0
+              ],
+              "u_Tiling": [
+                256.0,
+                256.0,
+                0,
+                0
+              ]
+            },
+            "Textures": {
+              "u_AlbedoMap": "Assets/Textures/Grid.png"
+            }
+          }
+        },
+        {
+          "type": "MeshCollider",
+          "enabled": true,
+          "data": {
+            "Is Trigger": false,
+            "Center": [
+              0,
+              0,
+              0
+            ],
+            "Bounciness": 0.0,
+            "Friction": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "name": "Spawn Point",
+      "active": true,
+      "parent": 0,
+      "transform": {
+        "position": [
+          0,
+          0.1,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": []
+    }
+  ],
+  "ui": []
+}
